@@ -235,9 +235,7 @@ document.addEventListener('DOMContentLoaded', function () {
     Edit Voter
 </button>
 
-<!-- If you need to trigger it with JavaScript -->
 <script>
-// Example: Trigger modal programmatically
 function openEditModal(voterId, firstname, lastname, gradelevel, section) {
     // Populate the form fields
     $('#edit .id').val(voterId);
@@ -250,7 +248,7 @@ function openEditModal(voterId, firstname, lastname, gradelevel, section) {
     $('#edit').modal('show');
 }
 
-// Example: Trigger from a table row click
+// Trigger from a table row click
 $(document).on('click', '.edit-btn', function() {
     var id = $(this).data('id');
     var firstname = $(this).data('firstname');
