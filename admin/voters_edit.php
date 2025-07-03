@@ -6,7 +6,7 @@
 		$firstname = $_POST['firstname'];
 		$lastname = $_POST['lastname'];
 		$gradelevel = $_POST['gradelevel'];
-		$section = $_POST['section'];  // Fixed: was overwriting $gradelevel
+		$section = $_POST['section'];
 		$password = $_POST['password'];
 
 		// Use prepared statement to prevent SQL injection

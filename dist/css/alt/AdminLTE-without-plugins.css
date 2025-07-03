@@ -1986,7 +1986,7 @@ a:focus {
 .chat .item > .attachment > .filename {
   font-weight: 600;
   font-size: 13px;
-  font-style: italic;
+  font-style: regular;
   margin: 0;
 }
 .chat .item > .attachment:before,
