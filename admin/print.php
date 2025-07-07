@@ -2,6 +2,7 @@
 // Enable error reporting for debugging
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
+date_default_timezone_set('Asia/Manila');
 
 try {
     // Check if session file exists
@@ -172,6 +173,7 @@ try {
     $content .= '
         <h2 align="center">'.htmlspecialchars($title).'</h2>
         <h4 align="center">Tally Result by Grade Level</h4>
+        <p align="center"><i>Generated on: '.date('F d, Y h:i A').'</i></p>
         <table border="1" cellspacing="0" cellpadding="3">
     ';
     $content .= generateRow($conn);
