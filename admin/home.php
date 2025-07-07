@@ -201,12 +201,12 @@
         datasets: [
           {
             label               : 'Votes',
-            fillColor           : 'rgba(60,141,188,0.9)',
-            strokeColor         : 'rgba(60,141,188,0.8)',
-            pointColor          : '#3b8bba',
-            pointStrokeColor    : 'rgba(60,141,188,1)',
+            fillColor           : 'rgba(4,71,125,1)',
+            strokeColor         : 'rgba(4,71,125,1)',
+            pointColor          : '#04477d',
+            pointStrokeColor    : 'rgba(4,71,125,1)',
             pointHighlightFill  : '#fff',
-            pointHighlightStroke: 'rgba(60,141,188,1)',
+            pointHighlightStroke: 'rgba(4,71,125,1)',
             data                : <?php echo $varray; ?>
           }
         ]
