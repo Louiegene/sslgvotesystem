@@ -5408,11 +5408,11 @@ table.text-center th {
 }
 .bg-light-blue-gradient {
   background: #04477d !important;
-  background: -webkit-gradient(linear, left bottom, left top, color-stop(0, #04477d), color-stop(1, #67a8ce)) !important;
-  background: -ms-linear-gradient(bottom, #04477d, #67a8ce) !important;
-  background: -moz-linear-gradient(center bottom, #04477d 0%, #67a8ce 100%) !important;
-  background: -o-linear-gradient(#67a8ce, #04477d) !important;
-  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#67a8ce', endColorstr='#04477d', GradientType=0) !important;
+  background: -webkit-gradient(linear, left bottom, left top, color-stop(0, #04477d), color-stop(1, #04477D)) !important;
+  background: -ms-linear-gradient(bottom, #04477d, #04477D) !important;
+  background: -moz-linear-gradient(center bottom, #04477d 0%, #04477D 100%) !important;
+  background: -o-linear-gradient(#04477D, #04477d) !important;
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#04477D', endColorstr='#04477d', GradientType=0) !important;
   color: #fff;
 }
 .bg-blue-gradient {
