@@ -97,7 +97,7 @@ try {
                             <tr>
                                 <td width="20%"></td>
                                 <td width="60%">'.$grade_display.':</td>
-                                <td width="20%">'.$votes.'</td>
+                                <td width="20%" align="center">'.$votes.'</td>
                             </tr>
                         ';
                     }
@@ -106,7 +106,7 @@ try {
                         <tr>
                             <td width="20%"></td>
                             <td width="60%">No votes recorded</td>
-                            <td width="20%">0</td>
+                            <td width="20%" align="center">0</td>
                         </tr>
                     ';
                 }
@@ -116,20 +116,10 @@ try {
                     <tr>
                         <td width="20%"></td>
                         <td width="60%"><b>Total:</b></td>
-                        <td width="20%"><b>'.$total_votes.'</b></td>
-                    </tr>
-                    <tr>
-                        <td colspan="3" style="height:10px;"></td>
+                        <td width="20%" align="center"><b>'.$total_votes.'</b></td>
                     </tr>
                 ';
             }
-
-            // Add spacing between positions
-            $contents .= '
-                <tr>
-                    <td colspan="3" style="height:15px;"></td>
-                </tr>
-            ';
         }
 
         return $contents;
@@ -171,12 +161,17 @@ try {
 
     $content = '';
     $content .= '
+        <h1 align="center">Limay Senior High School</h1>
         <h2 align="center">'.htmlspecialchars($title).'</h2>
-        <h4 align="center">Tally Result by Grade Level</h4>
         <p align="center"><i>Generated on: '.date('F d, Y h:i A').'</i></p>
         <table border="1" cellspacing="0" cellpadding="3">
     ';
     $content .= generateRow($conn);
+    $content .= '
+        <tr>
+            <td colspan="3" align="center" style="font-size:12px;"><i>****Nothing follows****</i></td>
+        </tr>
+    ';
     $content .= '</table>';
 
     $pdf->writeHTML($content);
