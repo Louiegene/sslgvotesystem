@@ -3,7 +3,7 @@
       <div class="pull-right hidden-xs">
         <b>All rights reserved</b>
       </div>
-      <strong>Copyright &copy; 2025 <a href="">Limay Senior High School</a></strong>
+      <strong>Copyright &copy; 2026 <a href="">Limay Senior High School</a></strong>
     </div>
     <!-- /.container -->
 </footer>
