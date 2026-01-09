@@ -70,7 +70,7 @@
 				    	else{
 				    		?>
 			    			<!-- Voting Ballot -->
-						    <form method="POST" id="ballotForm" action="submit_ballot.php">
+						    <form method="POST" id="ballotForm" action="submit_ballot.php" onsubmit="this.submit_button.disabled=true; return true;">
 				        		<?php
 				        			include 'includes/slugify.php';
 
